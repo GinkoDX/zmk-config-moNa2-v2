@@ -158,11 +158,11 @@ layers:
   - {t: ▽, type: trans}
   - Ctl+Z
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Ctl+Sft+TAB
   - Gui+Sft+LEFT ARROW
   - {t: ▽, type: trans}
   - Sft+Gui+RIGHT ARROW
-  - {t: ▽, type: trans}
+  - Ctl+TAB
   - LEFT CONTROL
   - LEFT WIN
   - LEFT ALT
