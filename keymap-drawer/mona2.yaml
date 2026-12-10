@@ -134,7 +134,7 @@ layers:
   - Sft+Ctl+LEFT ARROW
   - Sft+Ctl+UP ARROW
   - Sft+Ctl+RIGHT ARROW
-  - {t: ▽, type: trans}
+  - Sft+Ctl+L
   - Gui+LEFT ARROW
   - Ctl+PAGE UP
   - UP ARROW
