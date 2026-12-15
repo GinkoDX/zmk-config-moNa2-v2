@@ -38,8 +38,8 @@ layers:
   - LEFT WIN
   - LEFT ALT
   - {t: LANGUAGE 2, h: '1'}
-  - {t: LANG HANGEUL, h: '3'}
-  - {t: SPACE, h: '4'}
+  - {t: LANG HANGEUL, h: '2'}
+  - {t: SPACE, h: '3'}
   - {t: ENTER, h: '1'}
   - BACKSPACE
   - DELETE
@@ -167,8 +167,8 @@ layers:
   - LEFT WIN
   - LEFT ALT
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -212,7 +212,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - BT CLR ALL
   '5':
