@@ -21,7 +21,7 @@ layers:
   - J
   - K
   - L
-  - {t: ENTER, h: '3'}
+  - {t: LANG9, h: '3'}
   - {t: Z, h: LEFT SHIFT}
   - X
   - C
